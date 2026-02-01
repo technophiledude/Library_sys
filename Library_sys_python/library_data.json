@@ -1,0 +1,20 @@
+{
+    "books": [
+        {
+            "book_id": "11010",
+            "title": "Old man and the sea",
+            "author": "Ernest Hemingway",
+            "isbn": "",
+            "is_available": true,
+            "borrower_id": null
+        }
+    ],
+    "members": [
+        {
+            "person_id": "1101",
+            "name": "Min"
+        }
+    ],
+    "librarians": [],
+    "transactions": []
+}
